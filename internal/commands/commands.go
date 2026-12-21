@@ -110,7 +110,7 @@ func (g *Group) FindCommand(name string) *Command {
 
 // Dispatch resolves and executes a parsed line.
 func (r *Registry) Dispatch(c *Context, tokens []string, raw string) error {
-	if len(tokens) == 0 {
+	if len(tokens) < 1 {
 		return nil
 	}
 	head := tokens[0]
